@@ -1,0 +1,6 @@
+{
+  "name": "MetroRouter",
+  "description": "Escáner de diagnóstico de router vía Shizuku o Root con interfaz Metro de alto contraste que divide problemas modificables y permanentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

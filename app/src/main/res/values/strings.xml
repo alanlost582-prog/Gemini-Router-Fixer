@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MetroRouter</string>
+    <string name="app_subtitle">DIAGNÓSTICO DE ROUTER • SHIZUKU / ROOT</string>
+    <string name="no_account_badge">SIN CUENTA • 100% GRATUITO • SIN PLAN PREMIUM</string>
+    <string name="action_scan_router">ESCANEAR ROUTER</string>
+    <string name="action_scanning">ESCANEANDO…</string>
+    <string name="action_rescan">REESCANEAR</string>
+    <string name="action_authorize_shizuku">AUTORIZAR SHIZUKU</string>
+    <string name="action_open_shizuku">ABRIR SHIZUKU</string>
+    <string name="action_check_root">PROBAR ROOT (SU)</string>
+    <string name="action_open_gateway">ABRIR PANEL ROUTER</string>
+    <string name="action_export_report">EXPORTAR REPORTE</string>
+    <string name="action_copy">COPIAR</string>
+    <string name="action_settings">AJUSTES</string>
+    <string name="tab_overview">RESUMEN</string>
+    <string name="tab_modifiable">MODIFICABLES</string>
+    <string name="tab_permanent">PERMANENTES</string>
+    <string name="tab_console">CONSOLA</string>
+    <string name="label_modifiable_short">CAMBIABLES</string>
+    <string name="label_modifiable_desc">Se pueden corregir en configuración</string>
+    <string name="label_permanent_short">PERMANENTES</string>
+    <string name="label_permanent_desc">Hardware, firmware cerrado o ISP</string>
+    <string name="label_privilege_mode">MODO DE ACCESO</string>
+    <string name="label_gateway">PUERTA DE ENLACE</string>
+    <string name="label_vendor">FABRICANTE (OUI)</string>
+    <string name="label_wifi_band">BANDA / ESTÁNDAR</string>
+    <string name="label_dns_servers">SERVIDORES DNS</string>
+    <string name="label_nat_topology">TOPOLOGÍA NAT / WAN</string>
+    <string name="label_open_ports">PUERTOS DETECTADOS</string>
+    <string name="label_latency">LATENCIA GATEWAY</string>
+    <string name="empty_issues_modifiable">No se detectaron problemas modificables en esta auditoría.</string>
+    <string name="empty_issues_permanent">No se detectaron limitaciones permanentes de hardware o ISP.</string>
+    <string name="empty_scan_title">LISTO PARA AUDITAR EL ROUTER</string>
+    <string name="empty_scan_subtitle">Conecta Shizuku o Root (su) para inspección profunda de kernel, Wi-Fi, ARP, DNS, puertos y topología ISP, o ejecuta un escaneo estándar.</string>
+</resources>
